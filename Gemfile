@@ -66,7 +66,7 @@ end
 group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
 end
-gem "connection_pool", "~> 2.4"
+gem "connection_pool", "~> 3.0"
 gem "data_migrate"
 gem "json", "< 3"
 gem "pry-byebug"
