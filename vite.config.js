@@ -2,6 +2,7 @@ import { mergeDeepRight } from "ramda";
 import { alias } from "./config/build/config";
 import { define, entryPoints, extensions } from "./config/build/constants";
 import svgr from "vite-plugin-svgr";
+import { nodePolyfills } from "vite-plugin-node-polyfills";
 const postCssConfig = require("./postcss.config");
 
 const port = process.env.DEVSERVER_PORT || 8000;
@@ -21,6 +22,9 @@ const baseConfig = {
   },
   define,
   plugins: [
+    nodePolyfills({
+      include: ["util"],
+    }),
     svgr({
       svgrOptions: { exportType: "default" },
       include: "**/*.svg",
