@@ -40,7 +40,7 @@ const List = () => {
   if (either(isNil, isEmpty)(posts)) {
     return (
       <h1 className="my-5 text-center text-xl leading-5">
-        You have not created or been assigned any tasks 🥳
+        No posts yet. Create your first blog post to get started!
       </h1>
     );
   }
