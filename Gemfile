@@ -68,6 +68,6 @@ group :test do
 end
 gem "connection_pool", "~> 2.4"
 gem "data_migrate"
-gem "json", "< 3"
+gem "json", "< 4"
 gem "pry-byebug"
 gem "react-rails", "~> 2.7.1"
